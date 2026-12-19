@@ -1,4 +1,4 @@
 Headless Playwright + Zero-API deterministic/OCR/geometry + multimodal LLM cloud agent (GitHub Actions):
-1. Polled GA6 every 25s using authenticated browser storage state.
-2. Intercepted network payloads, HTML5 canvas fillText calls, D3/ECharts/Chart.js/Plotly/Highcharts/SVG DOM, hover tooltips, and in-memory chart screenshots.
-3. Extracted and schema-validated whole-dollar integers per date code with cross-provider fallback, offline OCR, and SVG axis-scale survival layers, then pushed an atomic commit.
+1. Polled GA6 Question 2 every 25s using authenticated browser storage state.
+2. Clicked every date control to capture tooltip 5x7 bitmap digit PNGs, stitched them into a 6x nearest-neighbor lossless contact sheet, and intercepted network/DOM/canvas/SVG data.
+3. Extracted and schema-validated whole-dollar integers per date code with cross-provider fallback, per-tile offline OCR, and SVG axis-scale survival layers, then pushed an atomic commit.
